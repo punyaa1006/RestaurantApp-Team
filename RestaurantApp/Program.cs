@@ -18,6 +18,7 @@ namespace RestaurantApp
                 new Restaurant(4, "Haidilao Hot Pot", " Hot Pot ", 4.8)
             };
 
+            // Display the list of restaurants
             Console.WriteLine($"เพิ่มร้านอาหาร : ");
             Console.Write($"ป้อนชื่อร้านอาหาร :");
             string name = Console.ReadLine();
@@ -58,7 +59,6 @@ namespace RestaurantApp
             Console.WriteLine($"จำนวนร้านทั้งหมด: {totalRestaurants} restaurant ");
             Console.WriteLine($"ค่าเฉลี่ยคะแนนรีวิวทั้งหมด: {averageRate:F2}");
             Console.WriteLine(new string('-', 40));
-
 
 
 
