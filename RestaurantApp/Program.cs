@@ -68,6 +68,9 @@ namespace RestaurantApp
             Console.WriteLine("Punyaphon Phetla");
             Console.WriteLine("Piyawat kosum");
             Console.WriteLine("Oplee");
+            Console.WriteLine("J");
+
+
         }
     }
 
