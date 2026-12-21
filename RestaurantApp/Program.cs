@@ -41,6 +41,7 @@ namespace RestaurantApp
             double highetScore = restaurants.Max(r => r.Rate);
             double lowestScrore = restaurants.Min(r => r.Rate);
 
+            // Display the highest and lowest scores
             Console.WriteLine($"คะแนนสูงสุด {highetScore}");
             Console.WriteLine($"คะแนนต่ำสุด {lowestScrore}");
 
