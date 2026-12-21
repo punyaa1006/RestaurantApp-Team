@@ -9,6 +9,7 @@ namespace RestaurantApp
     {
         static void Main(string[] args)
         {
+            // Create a list of restaurants
             List<Restaurant> restaurants = new List<Restaurant>
             {
                 new Restaurant(1, "Quanjude Roast Duck", "Beijing Cuisine", 4.5),
